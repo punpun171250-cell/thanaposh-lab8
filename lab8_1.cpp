@@ -1,10 +1,13 @@
 #include <iostream>
+using namespace std;
+
 
 int main() {
-    int a  =  20; b = 30;
-    int c = 4, output;
+    double a  =  20.0 ; 
+    double b = 30.0 ;
+    double c = 4.0 ;
 
-    outpot = a - b/c;
-    count << output: << output << \n;
+    double ans = a - b/c ;
+    cout << "output: " << ans ;
     return 0;
 }
